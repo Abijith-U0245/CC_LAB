@@ -1,0 +1,7 @@
+$ sudo apt-get update
+$ sudo apt install docker.io
+$ sudo docker run hello-world
+
+$ docker build -t python-test .
+$ docker run python-test
+Docker is magic!
